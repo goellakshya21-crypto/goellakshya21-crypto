@@ -1,6 +1,6 @@
 # Lakshya Goel
 
-I'm a **Data Analyst Intern at Ingradius**, where I build dashboards. I also build AI workflows and study how people use products. I'm looking for internships in data science, analytics, and applied AI.
+I'm a **Data Analyst Intern at Moon Beverages**, where I build dashboards. I also build AI workflows and study how people use products. I'm looking for internships in data science, analytics, and applied AI.
 
 ## Selected projects
 
